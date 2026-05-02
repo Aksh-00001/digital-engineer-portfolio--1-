@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0a0a;
+  --color-accent: #00ff9d;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
+
+body {
+  background-color: var(--color-background);
+  color: white;
+  cursor: none;
+  overflow-x: hidden;
+}
+
+/* Fallback for touch devices */
+@media (hover: none) and (pointer: coarse) {
+  body, a, button, input, textarea {
+    cursor: auto !important;
+  }
+}
+
+a, button, input, textarea {
+  cursor: none;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-background);
+}
+
+/* Hide scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
